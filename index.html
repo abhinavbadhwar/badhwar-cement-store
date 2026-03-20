@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Badhwar Cement Store</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f9fafc;
+}
+
+/* NAVBAR */
+nav {
+  padding: 15px 20px;
+  text-align: center;
+  background: white;
+  font-size: 20px;
+  font-weight: bold;
+  color: #d71920;
+}
+
+/* HERO */
+.hero {
+  padding: 60px 20px;
+  text-align: center;
+  background: linear-gradient(rgba(215,25,32,0.9), rgba(255,75,43,0.9));
+  color: white;
+}
+
+.hero h1 {
+  font-size: 28px;
+}
+
+.hero p {
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+/* BUTTONS */
+.btn {
+  width: 90%;
+  padding: 14px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+.call-btn {
+  background: #27ae60;
+  color: white;
+}
+
+.whatsapp-btn {
+  background: #25D366;
+  color: white;
+}
+
+/* SECTION */
+section {
+  padding: 30px 15px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* PRODUCTS */
+.products {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card {
+  width: 95%;
+  background: white;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+.card button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  background: #d71920;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+/* FEATURES */
+.feature-box {
+  background: white;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* FORM */
+.form input, .form textarea {
+  width: 95%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #111;
+  color: white;
+  margin-bottom: 60px;
+}
+
+/* STICKY BAR */
+.sticky-bar {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+}
+
+.sticky-bar button {
+  flex: 1;
+  padding: 15px;
+  font-size: 16px;
+  border: none;
+  color: white;
+}
+
+.call {
+  background: #27ae60;
+}
+
+.whatsapp {
+  background: #25D366;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>Badhwar Cement Store</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>ACC Cement Supplier</h1>
+  <p>Best Price • Fast Delivery • Trusted Dealer</p>
+
+  <button class="btn call-btn" onclick="callNow()">📞 Call Now</button>
+  <button class="btn whatsapp-btn" onclick="orderNow()">💬 Order on WhatsApp</button>
+</div>
+
+<!-- PRODUCTS -->
+<section>
+  <h2 class="section-title">Our Products</h2>
+
+  <div class="products">
+    <div class="card">
+      <h3>ACC OPC Cement</h3>
+      <p>₹350 / bag</p>
+      <button onclick="orderNow()">Order</button>
+    </div>
+
+    <div class="card">
+      <h3>ACC PPC Cement</h3>
+      <p>₹320 / bag</p>
+      <button onclick="orderNow()">Order</button>
+    </div>
+
+    <div class="card">
+      <h3>ACC Gold</h3>
+      <p>₹380 / bag</p>
+      <button onclick="orderNow()">Order</button>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section>
+  <h2 class="section-title">Why Choose Us</h2>
+
+  <div class="feature-box">✔ Fast Delivery</div>
+  <div class="feature-box">✔ Best Prices</div>
+  <div class="feature-box">✔ Trusted Dealer</div>
+  <div class="feature-box">✔ Bulk Orders Available</div>
+</section>
+
+<!-- DISTRIBUTOR -->
+<section class="form">
+  <h2 class="section-title">Become Distributor</h2>
+
+  <input type="text" placeholder="Your Name">
+  <input type="text" placeholder="Phone Number">
+  <input type="text" placeholder="City">
+  <textarea placeholder="Message"></textarea>
+
+  <button class="btn whatsapp-btn" onclick="sendDistributor()">Submit via WhatsApp</button>
+</section>
+
+<!-- CONTACT -->
+<section>
+  <h2 class="section-title">Contact</h2>
+  <p>📍 Punjab</p>
+  <p>📞 Your Number</p>
+</section>
+
+<!-- FOOTER -->
+<footer>© 2026 Badhwar Cement Store</footer>
+
+<!-- STICKY BAR -->
+<div class="sticky-bar">
+  <button class="call" onclick="callNow()">📞 Call</button>
+  <button class="whatsapp" onclick="orderNow()">💬 WhatsApp</button>
+</div>
+
+<script>
+function orderNow() {
+  let phone = "91XXXXXXXXXX";
+  let msg = "Hello, I want to order cement.";
+  window.open("https://wa.me/" + phone + "?text=" + encodeURIComponent(msg));
+}
+
+function callNow() {
+  window.location.href = "tel:XXXXXXXXXX";
+}
+
+function sendDistributor() {
+  let phone = "91XXXXXXXXXX";
+  let msg = "Hello, I want to become a distributor.";
+  window.open("https://wa.me/" + phone + "?text=" + encodeURIComponent(msg));
+}
+</script>
+
+</body>
+</html>
