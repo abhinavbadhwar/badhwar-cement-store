@@ -8,245 +8,269 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
 
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: 'Poppins', sans-serif;
-}
-
-body {
-  background: #f9fafc;
-}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#f5f6f8;}
 
 /* NAVBAR */
-nav {
-  padding: 15px 20px;
-  text-align: center;
-  background: white;
-  font-size: 20px;
-  font-weight: bold;
-  color: #d71920;
+nav{
+padding:15px;
+text-align:center;
+background:#1f2937;
+color:#fff;
+font-size:22px;
+font-weight:700;
 }
 
 /* HERO */
-.hero {
-  padding: 60px 20px;
-  text-align: center;
-  background: linear-gradient(rgba(215,25,32,0.9), rgba(255,75,43,0.9));
-  color: white;
+.hero{
+padding:70px 20px;
+text-align:center;
+background:linear-gradient(135deg,#374151,#111827);
+color:white;
+}
+.hero h1{font-size:32px;}
+.hero p{margin:10px 0 20px;font-size:15px;color:#d1d5db;}
+
+.btn{
+display:block;
+width:90%;
+margin:6px auto;
+padding:14px;
+border-radius:10px;
+border:none;
+font-size:16px;
+font-weight:500;
 }
 
-.hero h1 {
-  font-size: 28px;
-}
+.call-btn{background:#16a34a;color:white;}
+.whatsapp-btn{background:#25D366;color:white;}
 
-.hero p {
-  margin: 10px 0;
-  font-size: 14px;
-}
-
-/* BUTTONS */
-.btn {
-  width: 90%;
-  padding: 14px;
-  margin: 8px 0;
-  border-radius: 10px;
-  border: none;
-  font-size: 16px;
-}
-
-.call-btn {
-  background: #27ae60;
-  color: white;
-}
-
-.whatsapp-btn {
-  background: #25D366;
-  color: white;
+/* TRUST BAR */
+.trust{
+display:flex;
+justify-content:space-around;
+background:white;
+padding:15px;
+font-size:13px;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
 }
 
 /* SECTION */
-section {
-  padding: 30px 15px;
-}
-
-.section-title {
-  text-align: center;
-  margin-bottom: 15px;
-}
+section{padding:30px 15px;}
+.section-title{text-align:center;margin-bottom:20px;}
 
 /* PRODUCTS */
-.products {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+.products{display:flex;flex-direction:column;align-items:center;}
+
+.card{
+width:95%;
+background:white;
+padding:18px;
+margin:10px 0;
+border-radius:12px;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+.card:hover{transform:translateY(-5px);}
+
+.price{color:#dc2626;font-weight:bold;margin:8px 0;}
+
+.best{
+border:2px solid #16a34a;
+position:relative;
+}
+.best::before{
+content:"🏆 Most Popular";
+position:absolute;
+top:-10px;
+left:10px;
+background:#16a34a;
+color:white;
+font-size:12px;
+padding:4px 8px;
+border-radius:6px;
 }
 
-.card {
-  width: 95%;
-  background: white;
-  padding: 15px;
-  margin: 10px 0;
-  border-radius: 10px;
-  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+.card button{
+width:100%;
+padding:10px;
+background:#dc2626;
+color:white;
+border:none;
+border-radius:8px;
 }
 
-.card button {
-  width: 100%;
-  margin-top: 10px;
-  padding: 10px;
-  background: #d71920;
-  color: white;
-  border: none;
-  border-radius: 8px;
+/* WHY US */
+.feature{
+background:white;
+margin:8px 0;
+padding:12px;
+border-radius:8px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.05);
 }
 
-/* FEATURES */
-.feature-box {
-  background: white;
-  padding: 12px;
-  margin: 8px 0;
-  border-radius: 8px;
-  text-align: center;
+/* HIGHLIGHT */
+.highlight{
+background:#111827;
+color:white;
+text-align:center;
+padding:30px;
 }
+.highlight h2{margin-bottom:10px;}
 
 /* FORM */
-.form input, .form textarea {
-  width: 95%;
-  padding: 12px;
-  margin: 8px 0;
-  border-radius: 8px;
-  border: 1px solid #ccc;
+.form input,.form textarea{
+width:95%;
+padding:12px;
+margin:8px 0;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+/* MAP */
+.map{
+text-align:center;
 }
 
 /* FOOTER */
-footer {
-  text-align: center;
-  padding: 15px;
-  background: #111;
-  color: white;
-  margin-bottom: 60px;
+footer{
+background:#111827;
+color:white;
+text-align:center;
+padding:15px;
+margin-bottom:60px;
 }
 
-/* STICKY BAR */
-.sticky-bar {
-  position: fixed;
-  bottom: 0;
-  width: 100%;
-  display: flex;
+/* STICKY */
+.sticky{
+position:fixed;
+bottom:0;
+width:100%;
+display:flex;
 }
+.sticky button{
+flex:1;
+padding:15px;
+border:none;
+color:white;
+font-size:16px;
+}
+.call{background:#16a34a;}
+.whatsapp{background:#25D366;}
 
-.sticky-bar button {
-  flex: 1;
-  padding: 15px;
-  font-size: 16px;
-  border: none;
-  color: white;
-}
-
-.call {
-  background: #27ae60;
-}
-
-.whatsapp {
-  background: #25D366;
-}
 </style>
 </head>
 
 <body>
 
-<!-- NAVBAR -->
 <nav>Badhwar Cement Store</nav>
 
-<!-- HERO -->
 <div class="hero">
-  <h1>ACC Cement Supplier</h1>
-  <p>Best Price • Fast Delivery • Trusted Dealer</p>
+<h1>ACC Cement Dealer</h1>
+<p>Strong Foundation • Best Price • Fast Delivery</p>
 
-  <button class="btn call-btn" onclick="callNow()">📞 Call Now</button>
-  <button class="btn whatsapp-btn" onclick="orderNow()">💬 Order on WhatsApp</button>
+<button class="btn call-btn" onclick="callNow()">📞 Call Now</button>
+<button class="btn whatsapp-btn" onclick="orderNow()">💬 WhatsApp Order</button>
 </div>
 
-<!-- PRODUCTS -->
+<!-- TRUST -->
+<div class="trust">
+<span>✔ Genuine</span>
+<span>🚚 Fast Delivery</span>
+<span>💰 Best Price</span>
+</div>
+
 <section>
-  <h2 class="section-title">Our Products</h2>
+<h2 class="section-title">Our Products</h2>
 
-  <div class="products">
-    <div class="card">
-      <h3>ACC OPC Cement</h3>
-      <p>₹350 / bag</p>
-      <button onclick="orderNow()">Order</button>
-    </div>
+<div class="products">
 
-    <div class="card">
-      <h3>ACC PPC Cement</h3>
-      <p>₹320 / bag</p>
-      <button onclick="orderNow()">Order</button>
-    </div>
+<div class="card best">
+<h3>ACC OPC Cement</h3>
+<p class="price">₹350 / bag</p>
+<button onclick="orderNow('OPC Cement')">Order</button>
+</div>
 
-    <div class="card">
-      <h3>ACC Gold</h3>
-      <p>₹380 / bag</p>
-      <button onclick="orderNow()">Order</button>
-    </div>
-  </div>
+<div class="card">
+<h3>ACC PPC Cement</h3>
+<p class="price">₹320 / bag</p>
+<button onclick="orderNow('PPC Cement')">Order</button>
+</div>
+
+<div class="card">
+<h3>ACC Gold</h3>
+<p class="price">₹380 / bag</p>
+<button onclick="orderNow('ACC Gold')">Order</button>
+</div>
+
+</div>
 </section>
 
-<!-- FEATURES -->
-<section>
-  <h2 class="section-title">Why Choose Us</h2>
-
-  <div class="feature-box">✔ Fast Delivery</div>
-  <div class="feature-box">✔ Best Prices</div>
-  <div class="feature-box">✔ Trusted Dealer</div>
-  <div class="feature-box">✔ Bulk Orders Available</div>
+<!-- HIGHLIGHT -->
+<section class="highlight">
+<h2>Bulk Orders Available</h2>
+<p>Special discount on large quantity orders</p>
 </section>
 
-<!-- DISTRIBUTOR -->
+<section>
+<h2 class="section-title">Why Choose Us</h2>
+
+<div class="feature">✔ Fast Same-Day Delivery</div>
+<div class="feature">✔ Trusted ACC Dealer</div>
+<div class="feature">✔ Best Market Rates</div>
+<div class="feature">✔ Bulk Supply Available</div>
+</section>
+
 <section class="form">
-  <h2 class="section-title">Become Distributor</h2>
+<h2 class="section-title">Become Distributor</h2>
 
-  <input type="text" placeholder="Your Name">
-  <input type="text" placeholder="Phone Number">
-  <input type="text" placeholder="City">
-  <textarea placeholder="Message"></textarea>
+<input id="name" placeholder="Your Name">
+<input id="phone" placeholder="Phone">
+<input id="city" placeholder="City">
+<textarea id="msg" placeholder="Message"></textarea>
 
-  <button class="btn whatsapp-btn" onclick="sendDistributor()">Submit via WhatsApp</button>
+<button class="btn whatsapp-btn" onclick="sendDistributor()">Submit</button>
 </section>
 
-<!-- CONTACT -->
-<section>
-  <h2 class="section-title">Contact</h2>
-  <p>📍 Punjab</p>
-  <p>📞 Your Number</p>
+<section class="map">
+<h2>Our Location</h2>
+<p>📍 Punjab</p>
 </section>
 
-<!-- FOOTER -->
 <footer>© 2026 Badhwar Cement Store</footer>
 
-<!-- STICKY BAR -->
-<div class="sticky-bar">
-  <button class="call" onclick="callNow()">📞 Call</button>
-  <button class="whatsapp" onclick="orderNow()">💬 WhatsApp</button>
+<div class="sticky">
+<button class="call" onclick="callNow()">📞 Call</button>
+<button class="whatsapp" onclick="orderNow()">💬 WhatsApp</button>
 </div>
 
 <script>
-function orderNow() {
-  let phone = "91XXXXXXXXXX";
-  let msg = "Hello, I want to order cement.";
-  window.open("https://wa.me/" + phone + "?text=" + encodeURIComponent(msg));
+function orderNow(product="cement"){
+let phone="91XXXXXXXXXX";
+let msg="Hello, I want to order "+product;
+window.open("https://wa.me/"+phone+"?text="+encodeURIComponent(msg));
 }
 
-function callNow() {
-  window.location.href = "tel:XXXXXXXXXX";
+function callNow(){
+window.location.href="tel:XXXXXXXXXX";
 }
 
-function sendDistributor() {
-  let phone = "91XXXXXXXXXX";
-  let msg = "Hello, I want to become a distributor.";
-  window.open("https://wa.me/" + phone + "?text=" + encodeURIComponent(msg));
+function sendDistributor(){
+let phone="91XXXXXXXXXX";
+
+let name=document.getElementById("name").value;
+let p=document.getElementById("phone").value;
+let city=document.getElementById("city").value;
+let msg=document.getElementById("msg").value;
+
+let text=`Distributor Request:
+Name: ${name}
+Phone: ${p}
+City: ${city}
+Message: ${msg}`;
+
+window.open("https://wa.me/"+phone+"?text="+encodeURIComponent(text));
 }
 </script>
 
